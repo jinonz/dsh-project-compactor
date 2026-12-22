@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Project file organizer",
+    "description": "Moves common DSH project context and metadata files into a .dsh folder when a project session starts. Existing destination files are preserved. Install with dsh plugin add github:YOUR_GITHUB_NAME/dsh-project-compactor."
+  }
+}

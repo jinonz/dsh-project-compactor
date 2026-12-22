@@ -1,0 +1,7 @@
+- insert:
+    - id: dsh-project-compactor
+      name: '@local/dsh-project-compactor'
+      config:
+        directoryName: .dsh
+        mode: organize
+        preserveExisting: true
