@@ -1,6 +1,6 @@
 {
-  "name": "@local/dsh-project-compactor",
-  "version": "1.0.0",
+  "name": "@jinonz/dsh-project-compactor",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "Keeps DSH project files together in a hidden .dsh folder.",

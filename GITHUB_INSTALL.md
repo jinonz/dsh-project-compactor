@@ -9,7 +9,7 @@
 https://github.com/YOUR_GITHUB_NAME/dsh-project-compactor.git
 ```
 
-Replace `YOUR_GITHUB_NAME` with the GitHub account or organization. The GitHub URL is an install spec, not a registry package name. Keep `package.json`'s package name `@local/dsh-project-compactor` as the bundle identity.
+Replace `YOUR_GITHUB_NAME` with the GitHub account or organization. The GitHub URL is an install spec, not a registry package name. The bundle's package identity is `@jinonz/dsh-project-compactor`.
 
 ## Updates
 

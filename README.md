@@ -35,7 +35,7 @@ dsh plugin --profile desktop add https://github.com/jinonz/dsh-project-compactor
 ```yaml
 - insert:
     - id: dsh-project-compactor
-      name: '@local/dsh-project-compactor'
+      name: '@jinonz/dsh-project-compactor'
       config:
         directoryName: .dsh
         preserveExisting: true
